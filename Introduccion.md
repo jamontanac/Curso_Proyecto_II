@@ -26,10 +26,8 @@
 >  tecnología, análisis de datos y pensamiento crítico en un producto que genere valor real.
 
 # Quién soy
-![photo](./photo.jpeg)
+![photo](./photo.png)
 
-<!--stop-->
-**🪵Carpintero, 🧗Escalador ⛰ , Ψ = 〈Físico〉, 🚀HPC**
 >[!IMPORTANT]
 > **DOCENTE**
 > __jmontana@udemedellin.edu.co__
@@ -164,17 +162,3 @@ Cada equipo deberá analizar y documentar:
 > queremos que demuestren el poder de la ciencia de datos y la IA
 > para transformar desafíos reales en oportunidades tangibles.
 
-20 10 10 5 10 15 25 5
-4,48333333333333	Grupo 1
-4,4	Grupo 2
-3,88333333333333	Grupo 3
-4,6	Grupo 4
-4,8	Grupo 5
-3,75	Grupo 6
-2,23333333333333	Grupo 7
-4,51666666666667	Grupo 8
-4,63333333333333	Grupo 9
-4,81666666666667	Grupo 10
-4,06666666666667	Grupo 11
-3,75	Grupo 12
-4,35	Grupo 13

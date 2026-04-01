@@ -44,21 +44,21 @@
 
 # Clases
 
-- **14 de Octubre** - Clase Introductoria - Definicion de Equipos
+- **27 de Abril** - Clase Introductoria - Definicion de Equipos
 
-- **15 de Octubre** – Panorama General de IAOps/Mlops, ML, GenIA - Trabajo independiente
+- **28 de Abril** – Panorama General de IAOps/Mlops, ML, GenIA - Trabajo independiente
 
-- **20 de Octubre** – StoryTelling – Asesorias (15 min)
+- **29 de Abril** – StoryTelling – Asesorias (15 min)
 
-- **21 de Octubre** – Asesorias (30 min cada equipo)
+- **4 de Mayo** – Asesorias (30 min cada equipo)
 
-- **22 de Octubre** – Presentacion 30% - Pitch de idea de solucion innovadora
+- **5 de Mayo** – Presentacion 30% - Pitch de idea de solucion innovadora
 
-- **27 de Octubre** – Asesoria (30 min cada equipo)
+- **6 de Mayo** – Asesoria (30 min cada equipo)
 
-- **28 de Octubre** – Avances 30% - Avances de proyecto
+- **11 de Mayo** – Avances 30% - Avances de proyecto
 
-- **25 de Noviembre** – Evaluacion Final 40% - Presentacion ante pares del programa
+- **3 de Junio** – Evaluacion Final 40% - Presentacion ante pares del programa
 
 # Criterios del Proyecto
 
@@ -164,4 +164,17 @@ Cada equipo deberá analizar y documentar:
 > queremos que demuestren el poder de la ciencia de datos y la IA
 > para transformar desafíos reales en oportunidades tangibles.
 
-
+20 10 10 5 10 15 25 5
+4,48333333333333	Grupo 1
+4,4	Grupo 2
+3,88333333333333	Grupo 3
+4,6	Grupo 4
+4,8	Grupo 5
+3,75	Grupo 6
+2,23333333333333	Grupo 7
+4,51666666666667	Grupo 8
+4,63333333333333	Grupo 9
+4,81666666666667	Grupo 10
+4,06666666666667	Grupo 11
+3,75	Grupo 12
+4,35	Grupo 13

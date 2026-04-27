@@ -44,9 +44,9 @@
 
 - **27 de Abril** - Clase Introductoria - Definicion de Equipos
 
-- **28 de Abril** – Panorama General de IAOps/Mlops, ML, GenIA - Trabajo independiente
+- **28 de Abril** – StoryTelling - Panorama General de IAOps/Mlops, ML, GenIA - Trabajo independiente
 
-- **29 de Abril** – StoryTelling – Asesorias (15 min)
+- **29 de Abril** – Asesorias (15 min)
 
 - **4 de Mayo** – Asesorias (30 min cada equipo)
 

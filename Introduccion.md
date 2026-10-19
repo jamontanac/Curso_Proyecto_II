@@ -42,21 +42,21 @@
 
 # Clases
 
-- **27 de Abril** - Clase Introductoria - Definicion de Equipos
+- **19 de Octubre** – Clase Introductoria - Definición de Equipos
 
-- **28 de Abril** – StoryTelling - Panorama General de IAOps/Mlops, ML, GenIA - Trabajo independiente
+- **20 de Octubre** – Taller Storytelling 
 
-- **29 de Abril** – Asesorias (15 min)
+- **21 de Octubre** – Panorama General de IAOps, ML, GenIA - Trabajo independiente
 
-- **4 de Mayo** – Asesorias (30 min cada equipo)
+- **26 de Octubre** – Asesorías (30 min cada equipo)
 
-- **5 de Mayo** – Presentacion 30% - Pitch de idea de solucion innovadora
+- **27 de Octubre** – Presentación 30% - Pitch de idea de solución innovadora
 
-- **6 de Mayo** – Asesoria (30 min cada equipo)
+- **28 de Octubre** – Asesoría (30 min cada equipo)
 
-- **11 de Mayo** – Avances 30% - Avances de proyecto
+- **11 de Noviembre** – Avances 30% - Avances de proyecto
 
-- **3 de Junio** – Evaluacion Final 40% - Presentacion ante pares del programa
+- **25 de Noviembre** – Evaluación Final 40% - Presentación ante pares
 
 # Criterios del Proyecto
 
@@ -101,14 +101,35 @@
 
 | **Ámbito**                     | **Elemento Evaluado**     | **Cómo se mide**                                      | **Peso** |
 |:-------------------------------|:--------------------------|:------------------------------------------------------|:--------:|
-| 🎯 **Definición del Reto**     | Problema y contexto       | Precisión en la descripción y relevancia del desafío  |    20%   |
+| **Definición del Reto**     | Problema y contexto       | Precisión en la descripción y relevancia del desafío  |    20%   |
 |                                | Gravedad del impacto      | Claridad al exponer cómo afecta el proceso actual     |    10%   |
-| 🔍 **Solución Propuesta**      | Arquitectura              | Fluidez y lógica en el diseño de la solución          |    10%   |
+| **Solución Propuesta**      | Arquitectura              | Fluidez y lógica en el diseño de la solución          |    10%   |
 |                                | Innovación diferencial    | Nivel de originalidad respecto al estado previo       |     5%   |
-| ⚙️ **Implementación Técnica**  | Herramientas y frameworks | Adecuación y calidad de las tecnologías seleccionadas |    10%   |
+| **Implementación Técnica**  | Herramientas y frameworks | Adecuación y calidad de las tecnologías seleccionadas |    10%   |
 |                                | Estabilidad y robustez    | Funcionamiento fiable de código y herramientas        |    15%   |
-| 🌟 **Resultados y Proyección** | Valor generado            | Impacto cuantificable y beneficios tangibles          |    25%   |
+| **Resultados y Proyección** | Valor generado            | Impacto cuantificable y beneficios tangibles          |    25%   |
 |                                | Potencial de expansión    | Viabilidad de escalar y adaptar la solución           |     5%   |
+
+# Fecha final del curso
+
+> [!INFO]
+> **25 de Noviembre**: evaluación final (40%)
+
+### 🎤 Presentación en vivo (Presencial)
+
+- Solo 3 equipos de cada grupo presentarán en vivo.
+- Son 3 grupos, cada uno con un profesor diferente: 9 equipos en total.
+
+> [!WARNING]
+> **Solo 3 de los 9 equipos obtendrán la mejor nota.**
+
+### 🎥 Entrega en video
+
+- Los equipos que no presenten en vivo deberán grabar su presentación.
+- Entregarán el video junto con todos los documentos del trabajo (en enlaces públicos).
+
+> [!IMPORTANT]
+> **El video debe incluir todos los elementos de la rúbrica de la diapositiva anterior.**
 
 
 
